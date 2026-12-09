@@ -4,6 +4,9 @@ Steam판 **Ys: Memories of Celceta** 비공식 한글패치입니다. 게임 파
 
 **[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-celceta-korean-patch/releases/download/v1.1/Ys-Celceta-Korean-Patch-v1.1.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-celceta-korean-patch/releases/tag/v1.1)
 
+![타이틀 화면(메뉴 그림은 원문 영어)](images/celceta_title.jpg)
+![프롤로그 내레이션 한글화](images/celceta_prologue.jpg)
+
 ## 설치와 제거
 
 1. 게임과 런처를 종료하고 ZIP을 새 폴더에 모두 풉니다.
